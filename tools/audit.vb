@@ -14,9 +14,16 @@ Module Audit
  Private Sub Inspect(ByVal p As Part, ByVal leaf As Boolean, ByVal violations As System.Collections.Generic.List(Of String))
   Check(p.IsFullyLoaded AndAlso p.PartUnits = BasePart.Units.Millimeters, p.FullPath)
   Dim displayed As Integer = 0
-  For Each ex As Expression In p.Expressions
-   If ex.IsUserSpecified Then displayed += 1
-  Next
+  Dim flag As System.Reflection.PropertyInfo = GetType(Expression).GetProperty("IsUserSpecified")
+  If flag Is Nothing Then
+   ' Some NX Open builds expose the user collection only.
+   displayed = p.Expressions.GetExpressionsOfType(ExpressionCollection.Type.User, False).Length
+   Check(True, "User expression source: ExpressionCollection.Type.User")
+  Else
+   For Each ex As Expression In p.Expressions
+    If CBool(flag.GetValue(ex, Nothing)) Then displayed += 1
+   Next
+  End If
   Dim standalone As Integer = p.Expressions.GetExpressionsOfType(ExpressionCollection.Type.UserExcludeSystem, False).Length
   Check(True, "EXPRESSIONS displayed=" & displayed & " standalone=" & standalone)
   If displayed > 0 Then violations.Add(p.Leaf & " user expressions=" & displayed)
