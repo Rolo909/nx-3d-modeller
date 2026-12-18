@@ -1,0 +1,254 @@
+Unloaded: 0
+Update
+BOX Кольцо -40 -40 -30 39,5474398665704 40 0
+FACE Кольцо 16 r=4 at 9 -26,8467875 -15,5 bbox 0 -30,8467875 -19,5 18 -22,8467875 -11,5
+FACE Кольцо 16 r=40 at 15 0 0 bbox 0 -40 -39,5474398665704 30 40 40
+FACE Кольцо 16 r=4 at 9 0 31 bbox 0 -4 27 18 4 35
+FACE Кольцо 16 r=4 at 9 26,8467875 -15,5 bbox 0 22,8467875 -19,5 18 30,8467875 -11,5
+FACE Кольцо 16 r=6 at 15 0 -31 bbox 0 -6 -31 30 6 -25
+FACE Кольцо 16 r=21 at 15 0 0 bbox 0 -21 -21 30 21 21
+STATUS Кольцо SKETCH_000 WellConstrained 0
+STATUS Кольцо SKETCH_001 WellConstrained 0
+STATUS Кольцо SKETCH_002 WellConstrained 0
+BOX Фланец -40 -40 -30 40 40 25
+PAIR Фланец / Кольцо 3
+FACE Фланец 16 r=18 at 1,5 0 0 bbox 0 -18 -18 3 18 18
+FACE Фланец 16 r=4,5 at 8 0 -31 bbox 3 -4,5 -35,5 13 4,5 -26,5
+FACE Фланец 16 r=40 at 8 0 0 bbox 3 -40 -40 13 40 40
+FACE Фланец 16 r=4,5 at 8 26,8467875 15,5 bbox 3 22,3467875 11 13 31,3467875 20
+FACE Фланец 16 r=4,5 at 8 -26,8467875 15,5 bbox 3 -31,3467875 11 13 -22,3467875 20
+FACE Фланец 16 r=21 at 34 0 0 bbox 13 -21 -21 55 21 21
+FACE Фланец 16 r=13,5 at 27,5 0 0 bbox 0 -13,5 -13,5 55 13,5 13,5
+STATUS Фланец SKETCH_000 WellConstrained 0
+STATUS Фланец SKETCH_001 WellConstrained 0
+BOX Кронштейн -50 -45 0 100,005 45,005 42,005
+PAIR Кронштейн / Кольцо 3
+PAIR Кронштейн / Фланец 3
+FACE Кронштейн 16 r=2,00000000127383 at -47,9999999987262 -42,9999999987262 6 bbox -50 -45 0 -48 -43 12
+FACE Кронштейн 16 r=12,0000000008145 at 94,0024875 32,9999999991855 29,9999999991855 bbox 87,999975 32,9949999991855 29,9949999991855 100,005 45,005 42,005
+FACE Кронштейн 16 r=6,5 at 94 33 30 bbox 88 26,5 24 100 39,5 36,5
+FACE Кронштейн 16 r=4,5 at 15,5 -26,8467875 6 bbox 11 -31,3467875 0 20 -22,3467875 12
+FACE Кронштейн 16 r=4,5 at 15,5 26,8467875 6 bbox 11 22,3467875 0 20 31,3467875 12
+FACE Кронштейн 16 r=12,0000000008145 at 94 -32,9999999991855 29,9999999991855 bbox 88 -45 30 100 -32,9999999991855 42
+FACE Кронштейн 16 r=24 at 76 2,8421709430404E-14 24 bbox 76 -45 0 100 45 24,2419611683593
+FACE Кронштейн 16 r=2,00000000127383 at -47,9999999987262 42,9999999987262 6 bbox -50 43 0 -48 45 12
+FACE Кронштейн 16 r=6,5 at 94 -33 30 bbox 88 -39,5 24 100 -26,5 36,5
+FACE Кронштейн 16 r=4,5 at -31 0 6 bbox -35,5 -4,5 0 -26,5 4,5 12
+FACE Кронштейн 16 r=12 at 76 1,4210854715202E-14 24 bbox 76 -45 12 88 45 24,3663440662673
+FACE Кронштейн 16 r=21 at 0 0 6 bbox -21 -21 0 21 21 12
+STATUS Кронштейн SKETCH_000 WellConstrained 0
+STATUS Кронштейн SKETCH_001 WellConstrained 0
+<папка моделей>\Вариант 18\Кронштейн в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Кольцо
+Local prototype
+<папка моделей>\Вариант 18\Кольцо.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=5 circles=0 dimensions=3
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, EqualRadius, Coincident
+PROFILE=SKETCH_001 curves=5 circles=3 dimensions=4
+SKETCH_002 WellConstrained DOF=0
+Active part sketch SKETCH_002
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, Coincident
+PROFILE=SKETCH_002 curves=7 circles=0 dimensions=3
+SKETCH_COUNT=3 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37238
+Revolve(1) sketch curve 37422
+Revolve(1) sketch curve 37280
+Revolve(1) sketch curve 37423
+Revolve(1) section curves=4
+Extrude(3) sketch curve 37268
+Extrude(3) sketch curve 37246
+Extrude(3) sketch curve 37266
+Extrude(3) section curves=3
+Extrude(5) sketch curve 37427
+Extrude(5) sketch curve 37257
+Extrude(5) sketch curve 37254
+Extrude(5) sketch curve 37426
+Extrude(5) section curves=4
+Sketches used in sections=3
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Кольцо
+Component Фланец
+Local prototype
+<папка моделей>\Вариант 18\Фланец.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=9 circles=0 dimensions=7
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, EqualRadius, Coincident
+PROFILE=SKETCH_001 curves=5 circles=3 dimensions=4
+SKETCH_COUNT=2 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 38169
+Revolve(1) sketch curve 38428
+Revolve(1) sketch curve 38205
+Revolve(1) sketch curve 38429
+Revolve(1) sketch curve 38274
+Revolve(1) sketch curve 38177
+Revolve(1) sketch curve 38430
+Revolve(1) sketch curve 38173
+Revolve(1) section curves=8
+Extrude(3) sketch curve 38193
+Extrude(3) sketch curve 38185
+Extrude(3) sketch curve 38191
+Extrude(3) section curves=3
+Sketches used in sections=2
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Фланец
+Component Кронштейн
+Local prototype
+<папка моделей>\Вариант 18\Кронштейн.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=12
+Bent sheet requires bend faces
+INNER_BEND_FACES=1
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_000 curves=18 circles=4 dimensions=9
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, Collinear, EqualRadius, Coincident
+PROFILE=SKETCH_001 curves=21 circles=2 dimensions=6
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=1 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 39263
+SB Tab(1) sketch curve 39259
+SB Tab(1) sketch curve 39268
+SB Tab(1) sketch curve 39284
+SB Tab(1) sketch curve 39464
+SB Tab(1) sketch curve 39248
+SB Tab(1) sketch curve 39463
+SB Tab(1) sketch curve 39462
+SB Tab(1) sketch curve 39461
+SB Tab(1) sketch curve 39250
+SB Tab(1) section curves=10
+SB Normal Cutout(4) sketch curve 39294
+SB Normal Cutout(4) sketch curve 39339
+SB Normal Cutout(4) sketch curve 39473
+SB Normal Cutout(4) sketch curve 39304
+SB Normal Cutout(4) sketch curve 39472
+SB Normal Cutout(4) sketch curve 39291
+SB Normal Cutout(4) sketch curve 39471
+SB Normal Cutout(4) sketch curve 39467
+SB Normal Cutout(4) sketch curve 39342
+SB Normal Cutout(4) sketch curve 39468
+SB Normal Cutout(4) sketch curve 39469
+SB Normal Cutout(4) sketch curve 39470
+SB Normal Cutout(4) section curves=12
+Sketches used in sections=2
+Fixed=True
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Кронштейн
+Fixed count: 1
+Modeling violations:
+EDIT Кольцо.prt
+VIEW_ERROR SKETCH_000 Invalid object state
+DIM SKETCH_000 p2 19 Driving
+TEST SKETCH_000 p2 19 -> 19,02 V=101636,564210413 -> 101780,171093576 errors=0 changed=True
+DIM SKETCH_000 p1 21 Driving
+DIM SKETCH_000 p0 30 Driving
+VIEW_ERROR SKETCH_001 Invalid object state
+DIM SKETCH_001 p8 31 Driving
+TEST SKETCH_001 p8 31 -> 31,02 V=101636,564210413 -> 101636,564210413 errors=0 changed=False
+DIM SKETCH_001 p7 15.5 Driving
+TEST SKETCH_001 p7 15,5 -> 15,52 V=101636,564210413 -> 101636,564210413 errors=0 changed=False
+DIM SKETCH_001 p6 53.693575 Driving
+TEST SKETCH_001 p6 53,693575 -> 53,713575 V=101636,564210413 -> 101636,564210413 errors=0 changed=False
+DIM SKETCH_001 p5 8 Driving
+TEST SKETCH_001 p5 8 -> 8,02 V=101636,564210413 -> 101622,97556555 errors=0 changed=True
+VIEW_ERROR SKETCH_002 Invalid object state
+DIM SKETCH_002 p13 14 Driving
+TEST SKETCH_002 p13 14 -> 14,02 V=101636,564210413 -> 101636,564210413 errors=0 changed=False
+DIM SKETCH_002 p12 31 Driving
+TEST SKETCH_002 p12 31 -> 31,02 V=101636,564210413 -> 101643,764210413 errors=0 changed=True
+DIM SKETCH_002 p11 6 Driving
+EDIT Фланец.prt
+VIEW_ERROR SKETCH_000 Invalid object state
+DIM SKETCH_000 p6 19 Driving
+TEST SKETCH_000 p6 19 -> 19,02 V=78108,6327480397 -> 78158,9107968677 errors=0 changed=True
+DIM SKETCH_000 p5 3 Driving
+DIM SKETCH_000 p4 4.5 Driving
+DIM SKETCH_000 p3 13.5 Driving
+DIM SKETCH_000 p2 42 Driving
+DIM SKETCH_000 p1 10 Driving
+DIM SKETCH_000 p0 3 Driving
+VIEW_ERROR SKETCH_001 Invalid object state
+DIM SKETCH_001 p12 31 Driving
+TEST SKETCH_001 p12 31 -> 31,02 V=78108,6327480397 -> 78108,6327480397 errors=0 changed=False
+DIM SKETCH_001 p11 15.5 Driving
+TEST SKETCH_001 p11 15,5 -> 15,52 V=78108,6327480397 -> 78108,6327480397 errors=0 changed=False
+DIM SKETCH_001 p10 53.693575 Driving
+TEST SKETCH_001 p10 53,693575 -> 53,713575 V=78108,6327480397 -> 78108,6327480397 errors=0 changed=False
+DIM SKETCH_001 p9 9 Driving
+TEST SKETCH_001 p9 9 -> 9,02 V=78108,6327480397 -> 78100,141023097 errors=0 changed=True
+EDIT Кронштейн.prt
+VIEW_ERROR SKETCH_000 Invalid object state
+DIM SKETCH_000 p8 85.99999999745 Driving
+TEST SKETCH_000 p8 85,99999999745 -> 86,01999999745 V=163172,73835159 -> 163211,204191423 errors=0 changed=True
+DIM SKETCH_000 p7 53.693575 Driving
+DIM SKETCH_000 p6 84.5 Driving
+DIM SKETCH_000 p5 16.99999999873 Driving
+DIM SKETCH_000 p4 31 Driving
+DIM SKETCH_000 p3 15.5 Driving
+DIM SKETCH_000 p2 9 Driving
+DIM SKETCH_000 p1 42 Driving
+DIM SKETCH_000 p0 2.00000000127 Driving
+VIEW_ERROR SKETCH_001 Invalid object state
+DIM SKETCH_001 p23 3 Driving
+TEST SKETCH_001 p23 3 -> 3,02 V=163172,73835159 -> 163172,738351923 errors=0 changed=False
+DIM SKETCH_001 p22 30 Driving
+TEST SKETCH_001 p22 30 -> 30,02 V=163172,73835159 -> 163179,466585919 errors=0 changed=True
+DIM SKETCH_001 p21 96 Driving
+DIM SKETCH_001 p20 66 Driving
+DIM SKETCH_001 p19 12.00000000081 Driving
+DIM SKETCH_001 p18 13 Driving
+AUDIT_OK

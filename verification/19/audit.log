@@ -1,0 +1,174 @@
+Unloaded: 0
+Update
+BOX Втулка -27 -27 -8 27 27 16
+FACE Втулка 16 r=27 at 20 0 0 bbox 16 -27 -27 24 27 27
+FACE Втулка 16 r=15 at 12 0 0 bbox 0 -15 -15 24 15 15
+FACE Втулка 16 r=23 at 8 0 0 bbox 0 -23 -23 16 23 23
+STATUS Втулка SKETCH_000 WellConstrained 0
+BOX Крышка -50 -30 -30 50 30 0
+PAIR Крышка / Втулка 3
+FACE Крышка 16 r=50 at 7,5 0 0 bbox 0 -30 -50 15 30 -40
+FACE Крышка 16 r=28 at 4 0 0 bbox 0 -28 -28 8 28 28
+FACE Крышка 16 r=20 at 19 0 0 bbox 8 -20 -20 30 20 20
+FACE Крышка 16 r=30 at 22,5 0 0 bbox 15 -30 -30 30 30 30
+FACE Крышка 16 r=50 at 7,5 0 0 bbox 0 -30 40 15 30 50
+FACE Крышка 16 r=4 at 7,5 0 -40 bbox 0 -4 -44 15 4 -36
+FACE Крышка 16 r=4 at 7,5 0 40 bbox 0 -4 36 15 4 44
+STATUS Крышка SKETCH_000 WellConstrained 0
+BOX Кронштейн -50 -40 0 100 40 50
+PAIR Кронштейн / Втулка 3
+PAIR Кронштейн / Крышка 3
+FACE Кронштейн 16 r=5,5 at 96 -20 30 bbox 92 -25,5 24,5 100 -20 35,5
+FACE Кронштейн 16 r=16 at 84 0 16 bbox 84 -40 0 100 40 16
+FACE Кронштейн 16 r=8,00000000000001 at 84 0 16 bbox 84 -40 8 92 40 16
+FACE Кронштейн 16 r=4,5 at -40 0 4 bbox -44,5 -4,5 0 -35,5 4,5 8
+FACE Кронштейн 16 r=5,5 at 96 20 30 bbox 92 20 24,5 100 25,5 35,5
+FACE Кронштейн 16 r=23 at 0 0 4 bbox -23 -23 0 23 23 8
+FACE Кронштейн 16 r=4,5 at 40 0 4 bbox 35,5 -4,5 0 44,5 4,5 8
+STATUS Кронштейн SKETCH_000 WellConstrained 0
+STATUS Кронштейн SKETCH_001 WellConstrained 0
+<папка моделей>\Вариант 19\Кронштейн в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Втулка
+Local prototype
+<папка моделей>\Вариант 19\Втулка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=7 circles=0 dimensions=5
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37209
+Revolve(1) sketch curve 37334
+Revolve(1) sketch curve 37221
+Revolve(1) sketch curve 37335
+Revolve(1) sketch curve 37336
+Revolve(1) sketch curve 37213
+Revolve(1) section curves=6
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Втулка
+Component Крышка
+Local prototype
+<папка моделей>\Вариант 19\Крышка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+EXTRUDE
+EXTRUDE
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_000 curves=15 circles=5 dimensions=6
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(1) sketch curve 37871
+Extrude(1) sketch curve 37877
+Extrude(1) sketch curve 37910
+Extrude(1) sketch curve 37991
+Extrude(1) sketch curve 37883
+Extrude(1) sketch curve 37990
+Extrude(1) sketch curve 37867
+Extrude(1) section curves=7
+Extrude(2) sketch curve 37889
+Extrude(2) sketch curve 37871
+Extrude(2) section curves=2
+Extrude(3) sketch curve 37880
+Extrude(3) section curves=1
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Крышка
+Component Кронштейн
+Local prototype
+<папка моделей>\Вариант 19\Кронштейн.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=8
+Bent sheet requires bend faces
+INNER_BEND_FACES=1
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, EqualRadius, Vertical, Coincident
+PROFILE=SKETCH_000 curves=10 circles=3 dimensions=6
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=PointOnCurve, Vertical, Horizontal, Coincident
+PROFILE=SKETCH_001 curves=10 circles=0 dimensions=3
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=1 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 38654
+SB Tab(1) sketch curve 38394
+SB Tab(1) sketch curve 38658
+SB Tab(1) sketch curve 38807
+SB Tab(1) sketch curve 38806
+SB Tab(1) sketch curve 38805
+SB Tab(1) sketch curve 38679
+SB Tab(1) section curves=7
+SB Normal Cutout(4) sketch curve 38705
+SB Normal Cutout(4) sketch curve 38810
+SB Normal Cutout(4) sketch curve 38663
+SB Normal Cutout(4) sketch curve 38667
+SB Normal Cutout(4) section curves=4
+Sketches used in sections=2
+Fixed=True
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Кронштейн
+Fixed count: 1
+Modeling violations:
+EDIT Втулка.prt
+DIM SKETCH_000 p4 4 Driving
+TEST SKETCH_000 VerticalDim p4 4 -> 4,02 V=27947,6082463348 -> 27974,7616599583 errors=0 changed=True
+DIM SKETCH_000 p3 8 Driving
+DIM SKETCH_000 p2 15 Driving
+DIM SKETCH_000 p1 8 Driving
+DIM SKETCH_000 p0 16 Driving
+EDIT Крышка.prt
+DIM SKETCH_000 p5 60 Driving
+TEST SKETCH_000 HorizontalDim p5 60 -> 60,02 V=77816,0350343301 -> 77840,0327839394 errors=0 changed=True
+DIM SKETCH_000 p4 8 Driving
+TEST SKETCH_000 DiameterDim p4 8 -> 8,02 V=77816,0350343301 -> 77808,4857871835 errors=0 changed=True
+DIM SKETCH_000 p3 56 Driving
+DIM SKETCH_000 p2 60 Driving
+DIM SKETCH_000 p1 40 Driving
+DIM SKETCH_000 p0 50 Driving
+EDIT Кронштейн.prt
+DIM SKETCH_000 p5 80 Driving
+TEST SKETCH_000 VerticalDim p5 80 -> 80,02 V=100990,354237861 -> 101020,250166808 errors=0 changed=True
+DIM SKETCH_000 p4 60 Driving
+DIM SKETCH_000 p3 10 Driving
+DIM SKETCH_000 p2 80 Driving
+DIM SKETCH_000 p1 9 Driving
+TEST SKETCH_000 DiameterDim p1 9 -> 9,02 V=100990,354237861 -> 100985,825317892 errors=0 changed=True
+DIM SKETCH_000 p0 46 Driving
+DIM SKETCH_001 p17 24.5 Driving
+TEST SKETCH_001 VerticalDim p17 24,5 -> 24,52 V=100990,354237861 -> 100990,354237861 errors=0 changed=True
+DIM SKETCH_001 p16 40 Driving
+DIM SKETCH_001 p15 5.5 Driving
+AUDIT_OK

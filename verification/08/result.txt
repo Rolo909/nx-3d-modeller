@@ -1,0 +1,246 @@
+verification\08\audit.log
+Unloaded: 0
+Update
+BOX Ролик -66 -20 -46 -24 20 -4
+FACE Ролик 16 r=5,5 at 20 0 0 bbox 0 -5,5 -5,5 40 5,5 5,5
+FACE Ролик 16 r=21 at 20 0 0 bbox 3 -21 -21 37 21 21
+STATUS Ролик SKETCH_000 WellConstrained 0
+BOX Кронштейн -59,0000250000918 -30,0050000000001 -39,005 0 30,005 35,005
+PAIR Кронштейн / Ролик 2
+GAP Кронштейн / Ролик 2,00000000000002 mm
+FACE Кронштейн 16 r=10 at 12 -2 18 bbox 12 -39 8 22 35 18
+FACE Кронштейн 16 r=14,0000000003099 at 26,0024875 -24,9999999996901 44,9999999997819 bbox 21,999975 -39,005 44,9949999997819 30,0050000000001 -17,742614695 59,0000250000918
+FACE Кронштейн 16 r=10 at -12 -2 18 bbox -22 -39 8 -12 35 18
+FACE Кронштейн 16 r=5,5 at 26,0000000000001 -25 45 bbox 22,0000000000001 -30,5 39,5 30,0000000000001 -19,5 50,5
+FACE Кронштейн 16 r=8,5 at 0 0 4 bbox -8,5 -8,5 0 8,5 8,5 8
+FACE Кронштейн 16 r=5,5 at -26 -25 45 bbox -30 -30,5 39,5 -22 -19,5 50,5
+FACE Кронштейн 16 r=18 at 12 -2 18 bbox 12 -39 0 30 35 18
+FACE Кронштейн 16 r=18 at -12 -2 18 bbox -30 -39 0 -12 35 18
+FACE Кронштейн 16 r=14,0000000003099 at -26,0024875 -24,9999999996901 44,9999999997819 bbox -30,005 -39,005 44,9949999997819 -21,999975 -17,742614695 59,0000250000918
+STATUS Кронштейн SKETCH_000 WellConstrained 0
+STATUS Кронштейн SKETCH_001 WellConstrained 0
+BOX Корпус 0 -35 -40 56 35 40
+PAIR Корпус / Ролик 2
+GAP Корпус / Ролик 24,7055795281057 mm
+PAIR Корпус / Кронштейн 3
+FACE Корпус 16 r=2,00000000127382 at 20,0000000012738 0 25,9999999987262 bbox 18 -35 26 20 35 28
+FACE Корпус 16 r=17 at 3 0 0 bbox 0 -17 -17 6 17 17
+FACE Корпус 16 r=6 at 36 0 34 bbox 30 -6 28 42 6 40
+FACE Корпус 16 r=6 at 36 0 -34 bbox 30 -6 -40 42 6 -28
+FACE Корпус 16 r=2,00000000127382 at 20,0000000012738 0 -25,9999999987262 bbox 18 -35 -28 20 35 -26
+FACE Корпус 16 r=8 at 9 0 0 bbox 0 -8 -8 18 8 8
+STATUS Корпус SKETCH_000 WellConstrained 0
+STATUS Корпус SKETCH_001 WellConstrained 0
+STATUS Корпус SKETCH_002 WellConstrained 0
+STATUS Корпус SKETCH_003 WellConstrained 0
+<папка моделей>\Вариант 8\Корпус в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Ролик
+Local prototype
+<папка моделей>\Вариант 8\Ролик.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, Vertical, PointOnCurve, EqualRadius, Coincident
+PROFILE=SKETCH_000 curves=12 circles=0 dimensions=4
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37315
+Revolve(1) sketch curve 37316
+Revolve(1) sketch curve 37220
+Revolve(1) sketch curve 37240
+Revolve(1) sketch curve 37317
+Revolve(1) sketch curve 37209
+Revolve(1) section curves=6
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Ролик
+Component Кронштейн
+Local prototype
+<папка моделей>\Вариант 8\Кронштейн.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=8
+Bent sheet requires bend faces
+INNER_BEND_FACES=2
+BEND_STATE=Bent
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Vertical, Horizontal, Coincident
+PROFILE=SKETCH_000 curves=5 circles=1 dimensions=4
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Tangent, Horizontal, Vertical, Coincident
+PROFILE=SKETCH_001 curves=10 circles=1 dimensions=9
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=2 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 37905
+SB Tab(1) sketch curve 38102
+SB Tab(1) sketch curve 37909
+SB Tab(1) sketch curve 38101
+SB Tab(1) sketch curve 38100
+SB Tab(1) section curves=5
+SB Normal Cutout(5) sketch curve 37915
+SB Normal Cutout(5) sketch curve 38109
+SB Normal Cutout(5) sketch curve 38108
+SB Normal Cutout(5) sketch curve 38107
+SB Normal Cutout(5) sketch curve 38106
+SB Normal Cutout(5) sketch curve 37931
+SB Normal Cutout(5) sketch curve 37917
+SB Normal Cutout(5) sketch curve 38105
+SB Normal Cutout(5) section curves=8
+Sketches used in sections=2
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Кронштейн
+Component Корпус
+Local prototype
+<папка моделей>\Вариант 8\Корпус.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Collinear, EqualRadius, Coincident
+PROFILE=SKETCH_000 curves=18 circles=0 dimensions=6
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_001 curves=1 circles=1 dimensions=1
+SKETCH_002 WellConstrained DOF=0
+Active part sketch SKETCH_002
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_002 curves=1 circles=1 dimensions=1
+SKETCH_003 WellConstrained DOF=0
+Active part sketch SKETCH_003
+LABEL=Value RELATIONS=PointOnCurve, Coincident
+PROFILE=SKETCH_003 curves=2 circles=1 dimensions=2
+SKETCH_COUNT=4 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(1) sketch curve 39327
+Extrude(1) sketch curve 39149
+Extrude(1) sketch curve 39326
+Extrude(1) sketch curve 39325
+Extrude(1) sketch curve 39209
+Extrude(1) sketch curve 39324
+Extrude(1) sketch curve 39141
+Extrude(1) sketch curve 39153
+Extrude(1) sketch curve 39323
+Extrude(1) sketch curve 39160
+Extrude(1) section curves=10
+Extrude(3) sketch curve 39166
+Extrude(3) section curves=1
+Extrude(5) sketch curve 38911
+Extrude(5) section curves=1
+Extrude(7) sketch curve 39170
+Extrude(7) section curves=1
+Sketches used in sections=4
+Fixed=True
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Корпус
+Fixed count: 1
+Modeling violations:
+EDIT Ролик.prt
+DIM SKETCH_000 p3 12.5 Driving
+TEST SKETCH_000 VerticalDim p3 12,5 -> 12,52 V=51122,9425046524 -> 51228,0648555489 errors=0 changed=True
+DIM SKETCH_000 p2 5.5 Driving
+DIM SKETCH_000 p1 34.0000000015 Driving
+DIM SKETCH_000 p0 2.9999999985 Driving
+EDIT Кронштейн.prt
+DIM SKETCH_000 p3 39 Driving
+TEST SKETCH_000 VerticalDim p3 39 -> 39,02 V=69502,4290780391 -> 69521,9462455832 errors=0 changed=True
+DIM SKETCH_000 p2 35 Driving
+DIM SKETCH_000 p1 60 Driving
+DIM SKETCH_000 p0 17 Driving
+TEST SKETCH_000 DiameterDim p0 17 -> 17,02 V=69502,4290780391 -> 69498,1539987561 errors=0 changed=True
+DIM SKETCH_001 p29 8.027919086 Driving
+TEST_ERROR SKETCH_001 p29 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p29 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p29 -2,0069797715 The input parameter is NULL or invalid.
+DIM SKETCH_001 p28 20 Driving
+TEST_ERROR SKETCH_001 p28 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p28 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p28 -5 The input parameter is NULL or invalid.
+DIM SKETCH_001 p27 25 Driving
+TEST_ERROR SKETCH_001 p27 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p27 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p27 -6,25 The input parameter is NULL or invalid.
+DIM SKETCH_001 p26 3 Driving
+TEST_ERROR SKETCH_001 p26 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p26 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p26 -0,75 The input parameter is NULL or invalid.
+DIM SKETCH_001 p25 3 Driving
+TEST_ERROR SKETCH_001 p25 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p25 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p25 -0,75 The input parameter is NULL or invalid.
+DIM SKETCH_001 p24 35 Driving
+TEST_ERROR SKETCH_001 p24 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p24 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p24 -8,75 The input parameter is NULL or invalid.
+DIM SKETCH_001 p23 25 Driving
+TEST_ERROR SKETCH_001 p23 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p23 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p23 -6,25 The input parameter is NULL or invalid.
+DIM SKETCH_001 p22 14.00000000031 Driving
+TEST_ERROR SKETCH_001 p22 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p22 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p22 -3,5000000000775 The input parameter is NULL or invalid.
+DIM SKETCH_001 p21 11 Driving
+TEST_ERROR SKETCH_001 p21 0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p21 -0,02 The input parameter is NULL or invalid.
+TEST_ERROR SKETCH_001 p21 -2,75 The input parameter is NULL or invalid.
+UNVERIFIED SKETCH_001
+DIAMETER_UNVERIFIED SKETCH_001
+EDIT Корпус.prt
+DIM SKETCH_000 p5 80 Driving
+TEST SKETCH_000 VerticalDim p5 80 -> 80,02 V=130274,247900338 -> 130344,247907357 errors=0 changed=True
+DIM SKETCH_000 p4 51.99999999873 Driving
+DIM SKETCH_000 p3 36 Driving
+DIM SKETCH_000 p2 12 Driving
+DIM SKETCH_000 p1 6 Driving
+DIM SKETCH_000 p0 2.00000000127 Driving
+DIM SKETCH_001 p8 34 Driving
+TEST SKETCH_001 DiameterDim p8 34 -> 34,02 V=130274,247900338 -> 130280,658634307 errors=0 changed=True
+DIM SKETCH_002 p11 16 Driving
+TEST SKETCH_002 DiameterDim p11 16 -> 16,02 V=130274,247900338 -> 130265,194458629 errors=0 changed=True
+DIM SKETCH_003 p15 36 Driving
+TEST SKETCH_003 HorizontalDim p15 36 -> 36,02 V=130274,247900338 -> 130274,247900338 errors=0 changed=True
+DIM SKETCH_003 p14 12 Driving
+TEST SKETCH_003 DiameterDim p14 12 -> 12,02 V=130274,247900338 -> 130265,192573673 errors=0 changed=True
+AUDIT_OK
+FILES_OK

@@ -1,0 +1,374 @@
+verification\14\audit.log
+Unloaded: 0
+Update
+BOX Втулка -30 -30 -30 30 30 30
+FACE Втулка 16 r=30 at 30 0 0 bbox 0 -30 -30 60 30 30
+FACE Втулка 16 r=22,5 at 30 0 0 bbox 0 -22,5 -22,5 60 22,5 22,5
+STATUS Втулка SKETCH_000 WellConstrained 0
+BOX Крышка -53 -30 -1,95943487863577E-15 53 30 44
+PAIR Крышка / Втулка 3
+FACE Крышка 16 r=5 at 0 0 36,6478443260752 bbox -5 -5 29,2956886521505 5 5 44
+FACE Крышка 16 r=10 at 43 -20 21,549162437716 bbox 33 -30 11,8955443642038 43,8177628647962 -10 31,2027805112281
+FACE Крышка 16 r=30 at 0 13,8563617994262 0 bbox -30 -2,28727640114762 0 30 30 30
+FACE Крышка 16 r=4,5 at 43 20 7,00000000000001 bbox 38,5 15,5 0 47,5 24,5 14
+FACE Крышка 16 r=4,5 at 43 -20 7,00000000000001 bbox 38,5 -24,5 0 47,5 -15,5 14
+FACE Крышка 16 r=4,5 at -43 -20 7,00000000000001 bbox -47,5 -24,5 0 -38,5 -15,5 14
+FACE Крышка 16 r=10 at 43 20 21,549162437716 bbox 33 10 11,8955443642038 43,8177628647962 30 31,2027805112281
+FACE Крышка 16 r=10 at -43 -20 21,549162437716 bbox -43,8177628647962 -30 11,8955443642038 -33 -10 31,2027805112281
+FACE Крышка 16 r=43,9999999996824 at 0 0 3,17603128981621E-10 bbox -43,8177628647962 -30 11,8955443642038 43,8177628647962 30 44
+FACE Крышка 16 r=4,5 at -43 20 7,00000000000001 bbox -47,5 15,5 0 -38,5 24,5 14
+FACE Крышка 16 r=32 at 0 -15,8566827120883 0 bbox -32 -30 -1,95943487863577E-15 32 -1,71336542417655 32
+FACE Крышка 16 r=10 at -43 20 21,549162437716 bbox -43,8177628647962 10 11,8955443642038 -33 30 31,2027805112281
+STATUS Крышка SKETCH_000 WellConstrained 0
+STATUS Крышка SKETCH_001 WellConstrained 0
+STATUS Крышка SKETCH_002 WellConstrained 0
+STATUS Крышка SKETCH_003 WellConstrained 0
+STATUS Крышка SKETCH_004 WellConstrained 0
+STATUS Крышка SKETCH_005 WellConstrained 0
+STATUS Крышка SKETCH_006 WellConstrained 0
+BOX Корпус -73 -30 -60 73 30 0
+PAIR Корпус / Втулка 3
+PAIR Корпус / Крышка 3
+FACE Корпус 16 r=4 at -43 -20 -7,5 bbox -47 -24 -15 -39 -16 0
+FACE Корпус 16 r=43,9999999980874 at 0 -22 -1,91260478907128E-09 bbox -21,185185185 -30 -44 21,185185185 -14 -38,564075623
+FACE Корпус 16 r=4,5 at 63 -20 -53 bbox 58,5 -24,5 -60 67,5 -15,5 -46
+FACE Корпус 16 r=3,99999999913343 at -28,0000000008666 10,0000000008666 -19,7910459121065 bbox -32 9,74654644117918 -39,582091824213 -26,8211426016675 14 0
+FACE Корпус 16 r=3,99999999913342 at -69,0000000008666 26,0000000008666 -53 bbox -73 26 -60 -69 30 -46
+FACE Корпус 16 r=4,5 at 63 20 -53 bbox 58,5 15,5 -60 67,5 24,5 -46
+FACE Корпус 16 r=43,9999999980874 at 0 22 -1,91260478907128E-09 bbox -21,185185185 14 -44 21,185185185 30 -38,564075623
+FACE Корпус 16 r=32 at 0 -19,1505748809834 0 bbox -32 -30 -32 32 -8,30114976196672 0
+FACE Корпус 16 r=3,99999999913342 at 69,0000000008666 -26,0000000008666 -53 bbox 69 -30 -60 73 -26 -46
+FACE Корпус 16 r=3,99999999913343 at 28,0000000008666 -10,0000000008666 -19,7910459121065 bbox 26,3011497619667 -14 -39,582091824213 32 -8,30114976196672 0
+FACE Корпус 16 r=4 at 43 20 -7,5 bbox 39 16 -15 47 24 0
+FACE Корпус 16 r=3,99999999913342 at -69,0000000008666 -26,0000000008666 -53 bbox -73 -30 -60 -69 -26 -46
+FACE Корпус 16 r=10,0000000007266 at -25,9999999992734 0 -47,3286382657555 bbox -36 -30 -47,328638265 -21,185185185 30 -37,3286382650289
+FACE Корпус 16 r=4 at -43 20 -7,5 bbox -47 16 -15 -39 24 0
+FACE Корпус 16 r=4,5 at -63 20 -53 bbox -67,5 15,5 -60 -58,5 24,5 -46
+FACE Корпус 16 r=3,99999999913344 at -28,0000000008666 -10,0000000008666 -19,7945407755706 bbox -32 -14 -39,5890815511412 -26,3011497619672 -8,3011497619672 0
+FACE Корпус 16 r=3,99999999913342 at 69,0000000008666 26,0000000008666 -53 bbox 69 26 -60 73 30 -46
+FACE Корпус 16 r=10,0000000007266 at 25,9999999992734 0 -47,3286382657555 bbox 21,185185185 -30 -47,3286382657555 36 30 -37,3286382650289
+FACE Корпус 16 r=4 at 43 -20 -7,5 bbox 39 -24 -15 47 -16 0
+FACE Корпус 16 r=3,99999999913344 at 28,0000000008666 10,0000000008666 -19,7945407755706 bbox 26,8316010928612 9,73955671425098 -39,5890815511412 32 14 0
+FACE Корпус 16 r=4,5 at -63 -20 -53 bbox -67,5 -24,5 -60 -58,5 -15,5 -46
+FACE Корпус 16 r=30 at 0 21,1426221085857 0 bbox -30 12,2852442171715 -30 30 30 0
+STATUS Корпус SKETCH_000 WellConstrained 0
+STATUS Корпус SKETCH_001 WellConstrained 0
+STATUS Корпус SKETCH_002 WellConstrained 0
+STATUS Корпус SKETCH_003 WellConstrained 0
+STATUS Корпус SKETCH_004 WellConstrained 0
+STATUS Корпус SKETCH_005 WellConstrained 0
+STATUS Корпус SKETCH_006 WellConstrained 0
+<папка моделей>\Вариант 14\Корпус в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Втулка
+Local prototype
+<папка моделей>\Вариант 14\Втулка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=5 circles=0 dimensions=3
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37205
+Revolve(1) sketch curve 37305
+Revolve(1) sketch curve 37213
+Revolve(1) sketch curve 37306
+Revolve(1) section curves=4
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Втулка
+Component Крышка
+Local prototype
+<папка моделей>\Вариант 14\Крышка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, Collinear, Coincident
+PROFILE=SKETCH_000 curves=12 circles=0 dimensions=4
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_001 curves=1 circles=1 dimensions=1
+SKETCH_002 WellConstrained DOF=0
+Active part sketch SKETCH_002
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_002 curves=9 circles=5 dimensions=4
+SKETCH_003 WellConstrained DOF=0
+Active part sketch SKETCH_003
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_003 curves=2 circles=1 dimensions=3
+SKETCH_004 WellConstrained DOF=0
+Active part sketch SKETCH_004
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_004 curves=2 circles=1 dimensions=3
+SKETCH_005 WellConstrained DOF=0
+Active part sketch SKETCH_005
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_005 curves=2 circles=1 dimensions=3
+SKETCH_006 WellConstrained DOF=0
+Active part sketch SKETCH_006
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_006 curves=2 circles=1 dimensions=3
+SKETCH_COUNT=7 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(1) sketch curve 38130
+Extrude(1) sketch curve 37921
+Extrude(1) sketch curve 37836
+Extrude(1) sketch curve 38129
+Extrude(1) sketch curve 38128
+Extrude(1) sketch curve 38127
+Extrude(1) sketch curve 37832
+Extrude(1) sketch curve 38126
+Extrude(1) section curves=8
+Extrude(3) sketch curve 37928
+Extrude(3) section curves=1
+Extrude(5) sketch curve 37842
+Extrude(5) sketch curve 37840
+Extrude(5) sketch curve 37913
+Extrude(5) sketch curve 37903
+Extrude(5) sketch curve 37977
+Extrude(5) section curves=5
+Extrude(7) sketch curve 37844
+Extrude(7) section curves=1
+Extrude(9) sketch curve 37850
+Extrude(9) section curves=1
+Extrude(11) sketch curve 37871
+Extrude(11) section curves=1
+Extrude(13) sketch curve 37857
+Extrude(13) section curves=1
+Sketches used in sections=7
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Крышка
+Component Корпус
+Local prototype
+<папка моделей>\Вариант 14\Корпус.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, Collinear, Coincident
+PROFILE=SKETCH_000 curves=9 circles=0 dimensions=3
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Tangent, EqualRadius, PointOnCurve, Vertical, Coincident
+PROFILE=SKETCH_001 curves=7 circles=0 dimensions=4
+SKETCH_002 WellConstrained DOF=0
+Active part sketch SKETCH_002
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_002 curves=25 circles=2 dimensions=7
+SKETCH_003 WellConstrained DOF=0
+Active part sketch SKETCH_003
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_003 curves=25 circles=2 dimensions=7
+SKETCH_004 WellConstrained DOF=0
+Active part sketch SKETCH_004
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_004 curves=1 circles=1 dimensions=1
+SKETCH_005 WellConstrained DOF=0
+Active part sketch SKETCH_005
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_005 curves=22 circles=0 dimensions=3
+SKETCH_006 WellConstrained DOF=0
+Active part sketch SKETCH_006
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Coincident
+PROFILE=SKETCH_006 curves=8 circles=4 dimensions=3
+SKETCH_COUNT=7 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(1) sketch curve 40021
+Extrude(1) sketch curve 39619
+Extrude(1) sketch curve 40022
+Extrude(1) sketch curve 40023
+Extrude(1) sketch curve 39615
+Extrude(1) sketch curve 39623
+Extrude(1) section curves=6
+Extrude(3) sketch curve 40046
+Extrude(3) sketch curve 39811
+Extrude(3) sketch curve 39732
+Extrude(3) sketch curve 39629
+Extrude(3) sketch curve 40045
+Extrude(3) sketch curve 39729
+Extrude(3) section curves=6
+Extrude(5) sketch curve 39633
+Extrude(5) sketch curve 39638
+Extrude(5) sketch curve 40037
+Extrude(5) sketch curve 39804
+Extrude(5) sketch curve 40036
+Extrude(5) sketch curve 39771
+Extrude(5) sketch curve 40035
+Extrude(5) sketch curve 39642
+Extrude(5) sketch curve 39712
+Extrude(5) sketch curve 39803
+Extrude(5) section curves=10
+Extrude(7) sketch curve 39651
+Extrude(7) sketch curve 39656
+Extrude(7) sketch curve 40042
+Extrude(7) sketch curve 39775
+Extrude(7) sketch curve 40041
+Extrude(7) sketch curve 39779
+Extrude(7) sketch curve 40040
+Extrude(7) sketch curve 39648
+Extrude(7) sketch curve 39706
+Extrude(7) sketch curve 39778
+Extrude(7) section curves=10
+Extrude(9) sketch curve 39665
+Extrude(9) section curves=1
+Extrude(11) sketch curve 40032
+Extrude(11) sketch curve 39794
+Extrude(11) sketch curve 40031
+Extrude(11) sketch curve 39781
+Extrude(11) sketch curve 40030
+Extrude(11) sketch curve 39688
+Extrude(11) sketch curve 39685
+Extrude(11) sketch curve 39793
+Extrude(11) section curves=8
+Extrude(13) sketch curve 39670
+Extrude(13) sketch curve 39676
+Extrude(13) sketch curve 39673
+Extrude(13) sketch curve 39792
+Extrude(13) section curves=4
+Sketches used in sections=7
+Fixed=True
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Корпус
+Fixed count: 1
+Modeling violations:
+EDIT Втулка.prt
+DIM SKETCH_000 p2 7.5 Driving
+TEST SKETCH_000 VerticalDim p2 7,5 -> 7,52 V=74220,1264410589 -> 74446,396510341 errors=0 changed=True
+DIM SKETCH_000 p1 22.5 Driving
+DIM SKETCH_000 p0 60 Driving
+EDIT Крышка.prt
+DIM SKETCH_000 p3 106 Driving
+TEST SKETCH_000 HorizontalDim p3 106 -> 106,02 V=99956,0798602743 -> 99972,8798584035 errors=0 changed=True
+DIM SKETCH_000 p2 83.426614458 Driving
+DIM SKETCH_000 p1 43.99999999968 Driving
+DIM SKETCH_000 p0 30 Driving
+DIM SKETCH_001 p6 64 Driving
+TEST SKETCH_001 DiameterDim p6 64 -> 64,02 V=99956,0798602743 -> 99928,1254113191 errors=0 changed=True
+DIM SKETCH_002 p12 40 Driving
+TEST SKETCH_002 VerticalDim p12 40 -> 40,02 V=99956,0798602743 -> 99956,0798602743 errors=0 changed=True
+DIM SKETCH_002 p11 86 Driving
+DIM SKETCH_002 p10 10 Driving
+TEST SKETCH_002 DiameterDim p10 10 -> 10,02 V=99956,0798602743 -> 99951,8893330935 errors=0 changed=True
+DIM SKETCH_002 p9 9 Driving
+DIM SKETCH_003 p17 20 Driving
+TEST SKETCH_003 VerticalDim p17 20 -> 20,02 V=99956,0798602743 -> 99956,0798603145 errors=0 changed=True
+DIM SKETCH_003 p16 43 Driving
+DIM SKETCH_003 p15 20 Driving
+TEST SKETCH_003 DiameterDim p15 20 -> 20,02 V=99956,0798602743 -> 99953,016831375 errors=0 changed=True
+DIM SKETCH_004 p22 20 Driving
+TEST SKETCH_004 VerticalDim p22 20 -> 20,02 V=99956,0798602743 -> 99956,0798603084 errors=0 changed=True
+DIM SKETCH_004 p21 43 Driving
+DIM SKETCH_004 p20 20 Driving
+TEST SKETCH_004 DiameterDim p20 20 -> 20,02 V=99956,0798602743 -> 99953,0168326555 errors=0 changed=True
+DIM SKETCH_005 p27 20 Driving
+TEST SKETCH_005 VerticalDim p27 20 -> 20,02 V=99956,0798602743 -> 99956,0798603417 errors=0 changed=True
+DIM SKETCH_005 p26 43 Driving
+DIM SKETCH_005 p25 20 Driving
+TEST SKETCH_005 DiameterDim p25 20 -> 20,02 V=99956,0798602743 -> 99953,0168311838 errors=0 changed=True
+DIM SKETCH_006 p32 20 Driving
+TEST SKETCH_006 VerticalDim p32 20 -> 20,02 V=99956,0798602743 -> 99956,0798601327 errors=0 changed=True
+DIM SKETCH_006 p31 43 Driving
+DIM SKETCH_006 p30 20 Driving
+TEST SKETCH_006 DiameterDim p30 20 -> 20,02 V=99956,0798602743 -> 99953,0168317696 errors=0 changed=True
+EDIT Корпус.prt
+DIM SKETCH_000 p2 60 Driving
+TEST SKETCH_000 VerticalDim p2 60 -> 60,02 V=204860,661943528 -> 204901,461942607 errors=0 changed=True
+DIM SKETCH_000 p1 106 Driving
+DIM SKETCH_000 p0 30 Driving
+DIM SKETCH_001 p8 62 Driving
+TEST SKETCH_001 VerticalDim p8 62 -> 62,02 V=204860,661943528 -> 204860,661940498 errors=0 changed=True
+DIM SKETCH_001 p7 72 Driving
+DIM SKETCH_001 p6 43.99999999809 Driving
+DIM SKETCH_001 p5 10.00000000073 Driving
+DIM SKETCH_002 p17 52.00000000087 Driving
+TEST SKETCH_002 VerticalDim p17 52,00000000087 -> 52,02000000087 V=204860,661943528 -> 204871,208604825 errors=0 changed=True
+DIM SKETCH_002 p16 40 Driving
+DIM SKETCH_002 p15 6 Driving
+DIM SKETCH_002 p14 23 Driving
+DIM SKETCH_002 p13 36 Driving
+DIM SKETCH_002 p12 9 Driving
+TEST SKETCH_002 DiameterDim p12 9 -> 9,02 V=204860,661943528 -> 204852,736331618 errors=0 changed=True
+DIM SKETCH_002 p11 3.99999999913 Driving
+DIM SKETCH_003 p26 52.00000000087 Driving
+TEST SKETCH_003 VerticalDim p26 52,00000000087 -> 52,02000000087 V=204860,661943528 -> 204870,581661921 errors=0 changed=True
+DIM SKETCH_003 p25 40 Driving
+DIM SKETCH_003 p24 6 Driving
+DIM SKETCH_003 p23 23 Driving
+DIM SKETCH_003 p22 36 Driving
+DIM SKETCH_003 p21 9 Driving
+TEST SKETCH_003 DiameterDim p21 9 -> 9,02 V=204860,661943528 -> 204852,736332478 errors=0 changed=True
+DIM SKETCH_003 p20 3.99999999913 Driving
+DIM SKETCH_004 p29 64 Driving
+TEST SKETCH_004 DiameterDim p29 64 -> 64,02 V=204860,661943528 -> 204843,986088868 errors=0 changed=True
+DIM SKETCH_005 p34 20.00000000087 Driving
+TEST SKETCH_005 VerticalDim p34 20,00000000087 -> 20,02000000087 V=204860,661943528 -> 204838,715207862 errors=0 changed=True
+DIM SKETCH_005 p33 56 Driving
+DIM SKETCH_005 p32 3.99999999913 Driving
+DIM SKETCH_006 p39 40 Driving
+TEST SKETCH_006 VerticalDim p39 40 -> 40,02 V=204860,661943528 -> 204860,661943528 errors=0 changed=True
+DIM SKETCH_006 p38 86 Driving
+DIM SKETCH_006 p37 8 Driving
+TEST SKETCH_006 DiameterDim p37 8 -> 8,02 V=204860,661943528 -> 204845,563449235 errors=0 changed=True
+AUDIT_OK
+FILES_OK

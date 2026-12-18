@@ -1,0 +1,277 @@
+Unloaded: 0
+Update
+BOX Втулка -17 -23 -77 17 23 -43
+FACE Втулка 16 r=16 at 23 0 0 bbox 14 -16 -16 32 16 16
+FACE Втулка 16 r=17 at 36 0 0 bbox 32 -17 -17 40 17 17
+FACE Втулка 16 r=16 at 43 0 0 bbox 40 -16 -16 46 16 16
+FACE Втулка 16 r=16 at 3 0 0 bbox 0 -16 -16 6 16 16
+FACE Втулка 16 r=17 at 10 0 0 bbox 6 -17 -17 14 17 17
+FACE Втулка 16 r=6,5 at 23 0 0 bbox 0 -6,5 -6,5 46 6,5 6,5
+STATUS Втулка SKETCH_000 WellConstrained 0
+BOX Каркас -60 -30,0000000000001 -75 60 30,0000000000001 0
+PAIR Каркас / Втулка 2
+GAP Каркас / Втулка 1,00000000000006 mm
+FACE Каркас 16 r=6 at 0 18 12 bbox -40 18 6 40 24 12
+FACE Каркас 16 r=6 at 0 -18 12 bbox -40 -24 6 40 -18 12
+FACE Каркас 16 r=14,9999999997235 at -7,52316384526263E-32 -27,0000000000001 60,0000000002765 bbox -14,488887394 -30,0000000000001 63,882285677 14,488887394 -24,0000000000001 75
+FACE Каркас 16 r=4,5 at 50 0 3 bbox 45,5 -4,5 0 54,5 4,5 6
+FACE Каркас 16 r=12 at 0 -18 12 bbox -40 -30 0 40 -18 12
+FACE Каркас 16 r=6,5 at 7,52316384526261E-32 27,0000000000001 60 bbox -6,5 24,0000000000001 53,5 6,5 30,0000000000001 66,5
+FACE Каркас 16 r=4,5 at -50 0 3 bbox -54,5 -4,5 0 -45,5 4,5 6
+FACE Каркас 16 r=14,9999999997235 at 7,52316384526264E-32 27,0000000000001 60,0000000002765 bbox -14,488887394 24,0000000000001 63,882285677 14,488887394 30,0000000000001 75
+FACE Каркас 16 r=12 at 0 18 12 bbox -40 18 0 40 30 12
+FACE Каркас 16 r=6,5 at -7,52316384526265E-32 -27 60 bbox -6,5 -30 53,5 6,5 -24 66,5
+STATUS Каркас SKETCH_000 WellConstrained 0
+STATUS Каркас SKETCH_001 WellConstrained 0
+BOX Основание -60 -30 0 60 30 47
+PAIR Основание / Втулка 2
+GAP Основание / Втулка 43 mm
+PAIR Основание / Каркас 3
+FACE Основание 16 r=4,5 at 25 -27 40 bbox 20,5 -30 35,5 29,5 -24 44,5
+FACE Основание 16 r=2,00000000127382 at -17,9999999987262 -12,9999999987262 3 bbox -20 -15 0 -18 -13 6
+FACE Основание 16 r=6 at 0 18 12 bbox -40 18 6 40 24 12
+FACE Основание 16 r=2,00000000127382 at -17,9999999987262 12,9999999987262 3 bbox -20 13 0 -18 15 6
+FACE Основание 16 r=4,5 at -25 -27 40 bbox -29,5 -30 35,5 -20,5 -24 44,5
+FACE Основание 16 r=7 at -25 27 40 bbox -32 24 40 -18 30 47
+FACE Основание 16 r=4,5 at -25 27 40 bbox -29,5 24 35,5 -20,5 30 44,5
+FACE Основание 16 r=7 at -25 -27 40 bbox -32 -30 40 -18 -24 47
+FACE Основание 16 r=7 at 25 -27 40 bbox 18 -30 40 32 -24 47
+FACE Основание 16 r=4,5 at 25 27 40 bbox 20,5 24 35,5 29,5 30 44,5
+FACE Основание 16 r=2,00000000127382 at 17,9999999987262 -12,9999999987262 3 bbox 18 -15 0 20 -13 6
+FACE Основание 16 r=7 at 25 27 40 bbox 18 24 40 32 30 47
+FACE Основание 16 r=6 at 0 -18 12 bbox -40 -24 6 40 -18 12
+FACE Основание 16 r=12 at 0 18 12 bbox -40 18 0 40 30 12
+FACE Основание 16 r=4 at 50 0 3 bbox 46 -4 0 54 4 6
+FACE Основание 16 r=2,00000000127382 at 17,9999999987262 12,9999999987262 3 bbox 18 13 0 20 15 6
+FACE Основание 16 r=4 at -50 0 3 bbox -54 -4 0 -46 4 6
+FACE Основание 16 r=12 at 0 -18 12 bbox -40 -30 0 40 -18 12
+STATUS Основание SKETCH_000 WellConstrained 0
+STATUS Основание SKETCH_001 WellConstrained 0
+<папка моделей>\Вариант 7\Основание в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Втулка
+Local prototype
+<папка моделей>\Вариант 7\Втулка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Collinear, Coincident
+PROFILE=SKETCH_000 curves=13 circles=0 dimensions=8
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37221
+Revolve(1) sketch curve 37397
+Revolve(1) sketch curve 37245
+Revolve(1) sketch curve 37398
+Revolve(1) sketch curve 37399
+Revolve(1) sketch curve 37237
+Revolve(1) sketch curve 37400
+Revolve(1) sketch curve 37233
+Revolve(1) sketch curve 37401
+Revolve(1) sketch curve 37229
+Revolve(1) sketch curve 37402
+Revolve(1) sketch curve 37225
+Revolve(1) section curves=12
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Втулка
+Component Каркас
+Local prototype
+<папка моделей>\Вариант 7\Каркас.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=6
+Bent sheet requires bend faces
+INNER_BEND_FACES=2
+BEND_STATE=Bent
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, Collinear, EqualRadius, Coincident
+PROFILE=SKETCH_000 curves=22 circles=2 dimensions=7
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=PointOnCurve, Tangent, Vertical, Horizontal, Collinear, Coincident
+PROFILE=SKETCH_001 curves=13 circles=1 dimensions=7
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=2 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 38175
+SB Tab(1) sketch curve 38188
+SB Tab(1) sketch curve 38410
+SB Tab(1) sketch curve 38217
+SB Tab(1) sketch curve 38409
+SB Tab(1) sketch curve 38408
+SB Tab(1) sketch curve 38407
+SB Tab(1) sketch curve 38406
+SB Tab(1) sketch curve 38405
+SB Tab(1) sketch curve 38404
+SB Tab(1) sketch curve 38403
+SB Tab(1) sketch curve 38402
+SB Tab(1) sketch curve 38224
+SB Tab(1) sketch curve 38186
+SB Tab(1) sketch curve 38401
+SB Tab(1) sketch curve 38179
+SB Tab(1) sketch curve 38400
+SB Tab(1) sketch curve 38399
+SB Tab(1) section curves=18
+SB Normal Cutout(5) sketch curve 38199
+SB Normal Cutout(5) sketch curve 38416
+SB Normal Cutout(5) sketch curve 38213
+SB Normal Cutout(5) sketch curve 38415
+SB Normal Cutout(5) sketch curve 38414
+SB Normal Cutout(5) sketch curve 38413
+SB Normal Cutout(5) sketch curve 38196
+SB Normal Cutout(5) sketch curve 38204
+SB Normal Cutout(5) sketch curve 38193
+SB Normal Cutout(5) section curves=9
+Sketches used in sections=2
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Каркас
+Component Основание
+Local prototype
+<папка моделей>\Вариант 7\Основание.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=6
+Bent sheet requires bend faces
+INNER_BEND_FACES=2
+BEND_STATE=Bent
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, Vertical, EqualRadius, Collinear, Coincident
+PROFILE=SKETCH_000 curves=40 circles=2 dimensions=8
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, Vertical, Collinear, EqualRadius, Coincident
+PROFILE=SKETCH_001 curves=23 circles=2 dimensions=7
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=2 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 39852
+SB Tab(1) sketch curve 39888
+SB Tab(1) sketch curve 40100
+SB Tab(1) sketch curve 39892
+SB Tab(1) sketch curve 40099
+SB Tab(1) sketch curve 40098
+SB Tab(1) sketch curve 40097
+SB Tab(1) sketch curve 40096
+SB Tab(1) sketch curve 40095
+SB Tab(1) sketch curve 40094
+SB Tab(1) sketch curve 40093
+SB Tab(1) sketch curve 40092
+SB Tab(1) sketch curve 39899
+SB Tab(1) sketch curve 39907
+SB Tab(1) sketch curve 40103
+SB Tab(1) sketch curve 39947
+SB Tab(1) sketch curve 40102
+SB Tab(1) sketch curve 39930
+SB Tab(1) sketch curve 40101
+SB Tab(1) sketch curve 39856
+SB Tab(1) sketch curve 39910
+SB Tab(1) sketch curve 39948
+SB Tab(1) section curves=22
+SB Normal Cutout(5) sketch curve 39861
+SB Normal Cutout(5) sketch curve 39938
+SB Normal Cutout(5) sketch curve 40113
+SB Normal Cutout(5) sketch curve 39872
+SB Normal Cutout(5) sketch curve 40112
+SB Normal Cutout(5) sketch curve 40111
+SB Normal Cutout(5) sketch curve 40110
+SB Normal Cutout(5) sketch curve 39941
+SB Normal Cutout(5) sketch curve 40109
+SB Normal Cutout(5) sketch curve 40108
+SB Normal Cutout(5) sketch curve 40107
+SB Normal Cutout(5) sketch curve 39865
+SB Normal Cutout(5) sketch curve 40106
+SB Normal Cutout(5) sketch curve 39881
+SB Normal Cutout(5) section curves=14
+Sketches used in sections=2
+Fixed=True
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Основание
+Fixed count: 1
+Modeling violations:
+EDIT Втулка.prt
+DIM SKETCH_000 p7 1 Driving
+TEST SKETCH_000 VerticalDim p7 1 -> 1,02 V=32548,470687517 -> 32582,6713217811 errors=0 changed=True
+DIM SKETCH_000 p6 9.5 Driving
+DIM SKETCH_000 p5 6.5 Driving
+DIM SKETCH_000 p4 6 Driving
+DIM SKETCH_000 p3 8 Driving
+DIM SKETCH_000 p2 18 Driving
+DIM SKETCH_000 p1 8 Driving
+DIM SKETCH_000 p0 6 Driving
+EDIT Каркас.prt
+DIM SKETCH_000 p6 60 Driving
+TEST SKETCH_000 VerticalDim p6 60 -> 60,02 V=61857,5654669931 -> 61867,1654669931 errors=0 changed=True
+DIM SKETCH_000 p5 30 Driving
+DIM SKETCH_000 p4 120 Driving
+DIM SKETCH_000 p3 100 Driving
+DIM SKETCH_000 p2 80 Driving
+DIM SKETCH_000 p1 40 Driving
+DIM SKETCH_000 p0 9 Driving
+TEST SKETCH_000 DiameterDim p0 9 -> 9,02 V=61857,5654669931 -> 61854,168777016 errors=0 changed=True
+DIM SKETCH_001 p30 16.117714323 Driving
+TEST SKETCH_001 VerticalDim p30 16,117714323 -> 16,137714323 V=61857,5654669931 -> 61857,5654669908 errors=0 changed=False
+DIM SKETCH_001 p29 36 Driving
+TEST SKETCH_001 VerticalDim p29 36 -> 36,02 V=61857,5654669931 -> 61866,8371122632 errors=0 changed=True
+DIM SKETCH_001 p28 24 Driving
+DIM SKETCH_001 p27 88 Driving
+DIM SKETCH_001 p26 50.350627268 Driving
+DIM SKETCH_001 p25 14.99999999972 Driving
+DIM SKETCH_001 p24 13 Driving
+TEST SKETCH_001 DiameterDim p24 13 -> 13,02 V=61857,5654669931 -> 61852,66081254 errors=0 changed=True
+EDIT Основание.prt
+DIM SKETCH_000 p7 60 Driving
+TEST SKETCH_000 VerticalDim p7 60 -> 60,02 V=51229,5387010249 -> 51239,1387011384 errors=0 changed=True
+DIM SKETCH_000 p6 25.99999999873 Driving
+DIM SKETCH_000 p5 120 Driving
+DIM SKETCH_000 p4 100 Driving
+DIM SKETCH_000 p3 80 Driving
+DIM SKETCH_000 p2 36 Driving
+DIM SKETCH_000 p1 2.00000000127 Driving
+DIM SKETCH_000 p0 8 Driving
+TEST SKETCH_000 DiameterDim p0 8 -> 8,02 V=51229,5387010249 -> 51226,5190022798 errors=0 changed=True
+DIM SKETCH_001 p31 11 Driving
+TEST SKETCH_001 VerticalDim p31 11 -> 11,02 V=51229,5387010249 -> 51229,5387010249 errors=0 changed=False
+DIM SKETCH_001 p30 10 Driving
+TEST SKETCH_001 VerticalDim p30 10 -> 10,02 V=51229,5387010249 -> 51235,9201900325 errors=0 changed=True
+DIM SKETCH_001 p29 30 Driving
+DIM SKETCH_001 p28 86 Driving
+DIM SKETCH_001 p27 36 Driving
+DIM SKETCH_001 p26 7 Driving
+DIM SKETCH_001 p25 9 Driving
+TEST SKETCH_001 DiameterDim p25 9 -> 9,02 V=51229,5387010249 -> 51222,7453210708 errors=0 changed=True
+AUDIT_OK
