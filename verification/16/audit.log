@@ -1,0 +1,306 @@
+Unloaded: 0
+Update
+BOX Втулка -55 -19 -19 -13 19 19
+FACE Втулка 16 r=19 at 21 0 0 bbox 2 -19 -19 40 19 19
+FACE Втулка 17 r=18 at 41 0 0 bbox 40 -19 -19 42 19 19
+FACE Втулка 17 r=18 at 1 0 0 bbox 0 -19 -19 2 19 19
+FACE Втулка 16 r=5 at 33 0 0 bbox 24 -5 -5 42 5 5
+STATUS Втулка SKETCH_000 WellConstrained 0
+BOX Втулка 13 -19 -19 55 19 19
+PAIR Втулка / Втулка 2
+GAP Втулка / Втулка 26 mm
+FACE Втулка 16 r=19 at 21 0 0 bbox 2 -19 -19 40 19 19
+FACE Втулка 17 r=18 at 41 0 0 bbox 40 -19 -19 42 19 19
+FACE Втулка 17 r=18 at 1 0 0 bbox 0 -19 -19 2 19 19
+FACE Втулка 16 r=5 at 33 0 0 bbox 24 -5 -5 42 5 5
+STATUS Втулка SKETCH_000 WellConstrained 0
+BOX Стакан -60 -36 -36 -15 36 36
+PAIR Стакан / Втулка 3
+PAIR Стакан / Втулка 2
+GAP Стакан / Втулка 31,577840331473 mm
+FACE Стакан 16 r=21 at 30 0 0 bbox 20 -21 -21 40 21 21
+FACE Стакан 16 r=36 at 23,3 0 0 bbox 1,6 -36 -36 45 36 36
+FACE Стакан 16 r=30 at 10,8 0 0 bbox 1,6 -30 -30 20 30 30
+FACE Стакан 17 r=30,8 at 0,8 0 0 bbox 0 -31,6 -31,6 1,6 31,6 31,6
+FACE Стакан 17 r=35,2 at 0,8 0 0 bbox 0 -36 -36 1,6 36 36
+FACE Стакан 16 r=5 at 30 0 28,0518741719565 bbox 25 -5 20,1037483439131 35 5 36
+FACE Стакан 16 r=5,5 at 42,5 0 0 bbox 40 -5,5 -5,5 45 5,5 5,5
+STATUS Стакан SKETCH_000 WellConstrained 0
+STATUS Стакан SKETCH_001 WellConstrained 0
+BOX Стакан 15 -36 -36 60 36 36
+PAIR Стакан / Втулка 2
+GAP Стакан / Втулка 31,577840331473 mm
+PAIR Стакан / Втулка 3
+PAIR Стакан / Стакан 2
+GAP Стакан / Стакан 30 mm
+FACE Стакан 16 r=21 at 30 0 0 bbox 20 -21 -21 40 21 21
+FACE Стакан 16 r=36 at 23,3 0 0 bbox 1,6 -36 -36 45 36 36
+FACE Стакан 16 r=30 at 10,8 0 0 bbox 1,6 -30 -30 20 30 30
+FACE Стакан 17 r=30,8 at 0,8 0 0 bbox 0 -31,6 -31,6 1,6 31,6 31,6
+FACE Стакан 17 r=35,2 at 0,8 0 0 bbox 0 -36 -36 1,6 36 36
+FACE Стакан 16 r=5 at 30 0 28,0518741719565 bbox 25 -5 20,1037483439131 35 5 36
+FACE Стакан 16 r=5,5 at 42,5 0 0 bbox 40 -5,5 -5,5 45 5,5 5,5
+STATUS Стакан SKETCH_000 WellConstrained 0
+STATUS Стакан SKETCH_001 WellConstrained 0
+BOX Основание -60 -30 25 60 30 75
+PAIR Основание / Втулка 2
+GAP Основание / Втулка 17 mm
+PAIR Основание / Втулка 2
+GAP Основание / Втулка 17 mm
+PAIR Основание / Стакан 3
+PAIR Основание / Стакан 3
+FACE Основание 16 r=3,5 at 20 24 65 bbox 16,5 18 61,5 23,5 30 68,5
+FACE Основание 16 r=36 at 0 0 0 bbox -60 -25,9036676939772 25 60 25,9036676939772 36
+FACE Основание 16 r=3,5 at -20 24 65 bbox -23,5 18 61,5 -16,5 30 68,5
+FACE Основание 16 r=5,5 at 45 0 42,6312078168301 bbox 39,5 -5,5 35,2624156336601 50,5 5,5 50
+FACE Основание 16 r=5,5 at -45 0 42,6312078168301 bbox -50,5 -5,5 35,2624156336601 -39,5 5,5 50
+STATUS Основание SKETCH_000 WellConstrained 0
+STATUS Основание SKETCH_001 WellConstrained 0
+STATUS Основание SKETCH_002 WellConstrained 0
+<папка моделей>\Вариант 16\Основание в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Втулка
+Local prototype
+<папка моделей>\Вариант 16\Втулка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=9 circles=0 dimensions=7
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37245
+Revolve(1) sketch curve 37401
+Revolve(1) sketch curve 37260
+Revolve(1) sketch curve 37252
+Revolve(1) sketch curve 37264
+Revolve(1) sketch curve 37402
+Revolve(1) sketch curve 37256
+Revolve(1) sketch curve 37248
+Revolve(1) section curves=8
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Втулка
+Component Втулка
+Local prototype
+<папка моделей>\Вариант 16\Втулка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Horizontal, Vertical, Coincident
+PROFILE=SKETCH_000 curves=9 circles=0 dimensions=7
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37245
+Revolve(1) sketch curve 37401
+Revolve(1) sketch curve 37260
+Revolve(1) sketch curve 37252
+Revolve(1) sketch curve 37264
+Revolve(1) sketch curve 37402
+Revolve(1) sketch curve 37256
+Revolve(1) sketch curve 37248
+Revolve(1) section curves=8
+Sketches used in sections=1
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Втулка
+Component Стакан
+Local prototype
+<папка моделей>\Вариант 16\Стакан.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Vertical, PointOnCurve, Horizontal, Coincident
+PROFILE=SKETCH_000 curves=12 circles=0 dimensions=10
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=PointOnCurve, Coincident
+PROFILE=SKETCH_001 curves=2 circles=1 dimensions=2
+SKETCH_COUNT=2 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37996
+Revolve(1) sketch curve 38189
+Revolve(1) sketch curve 38190
+Revolve(1) sketch curve 37872
+Revolve(1) sketch curve 38004
+Revolve(1) sketch curve 37868
+Revolve(1) sketch curve 38008
+Revolve(1) sketch curve 38014
+Revolve(1) sketch curve 38191
+Revolve(1) sketch curve 38000
+Revolve(1) section curves=10
+Extrude(3) sketch curve 37986
+Extrude(3) section curves=1
+Sketches used in sections=2
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Стакан
+Component Стакан
+Local prototype
+<папка моделей>\Вариант 16\Стакан.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Vertical, PointOnCurve, Horizontal, Coincident
+PROFILE=SKETCH_000 curves=12 circles=0 dimensions=10
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=PointOnCurve, Coincident
+PROFILE=SKETCH_001 curves=2 circles=1 dimensions=2
+SKETCH_COUNT=2 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 37996
+Revolve(1) sketch curve 38189
+Revolve(1) sketch curve 38190
+Revolve(1) sketch curve 37872
+Revolve(1) sketch curve 38004
+Revolve(1) sketch curve 37868
+Revolve(1) sketch curve 38008
+Revolve(1) sketch curve 38014
+Revolve(1) sketch curve 38191
+Revolve(1) sketch curve 38000
+Revolve(1) section curves=10
+Extrude(3) sketch curve 37986
+Extrude(3) section curves=1
+Sketches used in sections=2
+Fixed=False
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Стакан
+Component Основание
+Local prototype
+<папка моделей>\Вариант 16\Основание.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+DATUM_CSYS
+SKETCH
+EXTRUDE
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=PointOnCurve, Horizontal, EqualRadius, Vertical, Coincident
+PROFILE=SKETCH_000 curves=11 circles=2 dimensions=6
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Coincident
+PROFILE=SKETCH_001 curves=1 circles=1 dimensions=1
+SKETCH_002 WellConstrained DOF=0
+Active part sketch SKETCH_002
+LABEL=Value RELATIONS=Horizontal, PointOnCurve, EqualRadius, Vertical, Coincident
+PROFILE=SKETCH_002 curves=8 circles=2 dimensions=6
+SKETCH_COUNT=3 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(1) sketch curve 39021
+Extrude(1) sketch curve 39061
+Extrude(1) sketch curve 39238
+Extrude(1) sketch curve 39065
+Extrude(1) sketch curve 39237
+Extrude(1) sketch curve 39073
+Extrude(1) sketch curve 39240
+Extrude(1) sketch curve 39025
+Extrude(1) sketch curve 39239
+Extrude(1) sketch curve 39069
+Extrude(1) section curves=10
+Extrude(3) sketch curve 39056
+Extrude(3) section curves=1
+Extrude(5) sketch curve 39031
+Extrude(5) sketch curve 39029
+Extrude(5) sketch curve 39244
+Extrude(5) sketch curve 39038
+Extrude(5) sketch curve 39243
+Extrude(5) sketch curve 39047
+Extrude(5) section curves=6
+Sketches used in sections=3
+Fixed=True
+Solved
+Solved
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Основание
+Fixed count: 1
+Modeling violations:
+EDIT Втулка.prt
+DIM SKETCH_000 p6 2 Driving
+TEST SKETCH_000 VerticalDim p6 2 -> 2,02 V=45758,3441970865 -> 45853,7304898719 errors=0 changed=True
+DIM SKETCH_000 p5 12 Driving
+DIM SKETCH_000 p4 5 Driving
+DIM SKETCH_000 p3 2 Driving
+DIM SKETCH_000 p2 16 Driving
+DIM SKETCH_000 p1 22 Driving
+DIM SKETCH_000 p0 2 Driving
+EDIT Стакан.prt
+DIM SKETCH_000 p9 1.6 Driving
+TEST SKETCH_000 VerticalDim p9 1,6 -> 1,62 V=96771,1649643732 -> 96969,5480366069 errors=0 changed=True
+DIM SKETCH_000 p8 2.8 Driving
+DIM SKETCH_000 p7 1.6 Driving
+DIM SKETCH_000 p6 9 Driving
+DIM SKETCH_000 p5 15.5 Driving
+DIM SKETCH_000 p4 5.5 Driving
+DIM SKETCH_000 p3 5 Driving
+DIM SKETCH_000 p2 20 Driving
+DIM SKETCH_000 p1 18.4 Driving
+DIM SKETCH_000 p0 1.6 Driving
+DIM SKETCH_001 p13 30 Driving
+TEST SKETCH_001 HorizontalDim p13 30 -> 30,02 V=96771,1649643732 -> 96771,1649643573 errors=0 changed=True
+DIM SKETCH_001 p12 10 Driving
+TEST SKETCH_001 DiameterDim p12 10 -> 10,02 V=96771,1649643732 -> 96766,40796658 errors=0 changed=True
+EDIT Основание.prt
+DIM SKETCH_000 p5 60 Driving
+TEST SKETCH_000 VerticalDim p5 60 -> 60,02 V=138519,637385074 -> 138579,637385074 errors=0 changed=True
+DIM SKETCH_000 p4 20 Driving
+DIM SKETCH_000 p3 120 Driving
+DIM SKETCH_000 p2 90 Driving
+DIM SKETCH_000 p1 30 Driving
+DIM SKETCH_000 p0 11 Driving
+TEST SKETCH_000 DiameterDim p0 11 -> 11,02 V=138519,637385074 -> 138509,806254509 errors=0 changed=True
+DIM SKETCH_001 p8 72 Driving
+TEST SKETCH_001 DiameterDim p8 72 -> 72,02 V=138519,637385074 -> 138458,210312655 errors=0 changed=True
+DIM SKETCH_002 p16 10 Driving
+TEST SKETCH_002 VerticalDim p16 10 -> 10,02 V=138519,637385074 -> 138534,037385798 errors=0 changed=True
+DIM SKETCH_002 p15 15 Driving
+DIM SKETCH_002 p14 50 Driving
+DIM SKETCH_002 p13 60 Driving
+DIM SKETCH_002 p12 40 Driving
+DIM SKETCH_002 p11 7 Driving
+TEST SKETCH_002 DiameterDim p11 7 -> 7,02 V=138519,637385074 -> 138514,351969594 errors=0 changed=True
+AUDIT_OK

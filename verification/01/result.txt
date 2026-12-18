@@ -1,0 +1,253 @@
+verification\01\audit.log
+Line 208: Warning: Переменная "settings" передается по ссылке до присвоения ей значения. Во время выполнения может произойти исключение, связанное с пустой ссылкой. Убедитесь, что структура и все члены ссылки инициализированы.
+
+
+Journal execution results for verification\geometrycheck.vb...
+Execution was successful.
+Compile Warnings:
+Line 208: Warning: ���������� "settings" ���������� �� ������ �� ���������� �� ��������. �� ����� ���������� ����� ��������� ����������, ��������� � ������ �������. ���������, ��� ��������� � ��� ����� ������ ����������������.
+
+==================================================
+Please see log file in <временная папка NX>/saida2134cd51.syslog
+==================================================
+Unloaded: 0
+Update
+BOX Тарелка -37,4852813742386 -37,4852813742386 -75 37,4852813742386 37,4852813742386 -55
+FACE Тарелка 17 r=22,4393398282202 at 13,4393398282202 0 0 bbox 6,87867965644036 -29 -29 20 29 29
+FACE Тарелка 17 r=28,8033008588991 at 11,3180194846605 0 0 bbox 2,63603896932107 -37,4852813742386 -37,4852813742386 20 37,4852813742386 37,4852813742386
+FACE Тарелка 16 r=7 at 3 0 0 bbox 0 -7 -7 6 7 7
+STATUS Тарелка SKETCH_000 WellConstrained 0
+BOX Фиксатор -32,5 -60 -81 32,5 60 -15
+PAIR Фиксатор / Тарелка 1
+FACE Фиксатор 16 r=12 at 0 48,0000000000001 54 bbox -10 36 54 10 48,5487549958332 66
+FACE Фиксатор 16 r=4,5 at 0 -50 63 bbox -4,5 -54,5 60 4,5 -48,0000000000001 66
+FACE Фиксатор 16 r=4,5 at 0 50 63 bbox -4,5 48,0000000000001 60 4,5 54,5 66
+FACE Фиксатор 16 r=6 at 16 -35,0178525897863 3 bbox 12,7104475399873 -30 -3,01644710411669E-16 13,5064935064935 -29,5605249134559 6
+FACE Фиксатор 16 r=6 at -0,0976230374820304 30 12 bbox -13,1746937291055 29,7309998858459 6 12,9794476541414 36 12
+FACE Фиксатор 16 r=7 at 0 0 3 bbox -7 -7 0 7 7 6
+FACE Фиксатор 16 r=10 at 0 50 63 bbox -10 50 60 10 60 66
+FACE Фиксатор 16 r=6 at -16 35,0178525897863 3 bbox -13,5064935064935 29,5605249134559 -3,01644710411669E-16 -12,7104475399873 30 6
+FACE Фиксатор 16 r=6 at 0 48,0000000000001 54 bbox -10 42 54 10 48,2778964950809 60
+FACE Фиксатор 16 r=32,5 at 0 0 3 bbox 13,5064935064935 -29,5605249134559 0 32,5 29,5605249134559 6
+FACE Фиксатор 16 r=6 at 0,0976230374819878 -30 12 bbox -12,9794476541414 -36 6 13,1746937291054 -29,7309998858459 12
+FACE Фиксатор 16 r=6 at 0 -48,0000000000001 54 bbox -10 -48,2778964950808 54 10 -42 60
+FACE Фиксатор 16 r=10 at 0 -50 63 bbox -10 -60 60 10 -50 66
+FACE Фиксатор 16 r=12 at 0,030283036005649 30 12 bbox -13,0511898789757 30 -3,01644710411669E-16 13,111755950987 42 12
+FACE Фиксатор 16 r=32,5 at 0 0 3 bbox -32,5 -29,5605249134559 0 -13,5064935064935 29,5605249134559 6
+FACE Фиксатор 16 r=12 at -0,030283036005649 -30 12 bbox -13,111755950987 -42 -3,01644710411669E-16 13,0511898789757 -30 12
+FACE Фиксатор 16 r=12 at 0 -48,0000000000001 54 bbox -10 -48,5487549958333 54 10 -36 66
+FACE Фиксатор 16 r=6 at -16 -35,0178525897863 3 bbox -13,5064935064935 -30 -2,1947937991697E-17 -12,7104475399873 -29,5605249134559 6
+FACE Фиксатор 16 r=6 at 16 35,0178525897863 3 bbox 12,7104475399873 29,5605249134559 -2,1947937991697E-17 13,5064935064935 30 6
+STATUS Фиксатор SKETCH_000 WellConstrained 0
+STATUS Фиксатор SKETCH_001 WellConstrained 0
+BOX Основание -60 -60 -15 60 60 20
+PAIR Основание / Тарелка 2
+GAP Основание / Тарелка 40 mm
+PAIR Основание / Фиксатор 3
+FACE Основание 16 r=10 at 0 -50 -7,5 bbox -7,07106781186548 -60 -15 7,07106781186548 -57,0710678118655 0
+FACE Основание 16 r=32 at 0 0 -12,5 bbox -32 -32 -15 32 32 -10
+FACE Основание 16 r=10 at 50 0 -7,5 bbox 57,0710678118655 -7,07106781186548 -15 60 7,07106781186549 0
+FACE Основание 16 r=4 at 0 -50 -7,5 bbox -4 -54 -15 4 -46 0
+FACE Основание 17 r=28,5 at 0 0 10 bbox -33,5212121394351 -33,5212121394351 2,27505824702293 33,5212121394351 33,5212121394351 17,7249417529771
+FACE Основание 16 r=10 at 0 50 -7,5 bbox -7,07106781186549 57,0710678118655 -15 7,07106781186547 60 0
+FACE Основание 16 r=4 at 0 50 -7,5 bbox -4 46 -15 4 54 0
+FACE Основание 16 r=4,5 at -50 0 -7,5 bbox -54,5 -4,5 -15 -45,5 4,5 0
+FACE Основание 16 r=13,5 at 0 0 5 bbox -13,5 -13,5 -10 13,5 13,5 20
+FACE Основание 16 r=10 at -50 0 -7,5 bbox -60 -7,07106781186549 -15 -57,0710678118655 7,07106781186548 0
+FACE Основание 16 r=4,5 at 50 0 -7,5 bbox 45,5 -4,5 -15 54,5 4,5 0
+STATUS Основание SKETCH_000 WellConstrained 0
+STATUS Основание SKETCH_001 WellConstrained 0
+<папка моделей>\Вариант 1\Основание в сборе.prt
+EXPRESSIONS displayed=0 standalone=0
+Solids: 0
+Assembly
+Component Тарелка
+Local prototype
+<папка моделей>\Вариант 1\Тарелка.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Collinear, Coincident, PointOnCurve, Parallel, Concentric, Tangent, Vertical, Horizontal
+PROFILE=SKETCH_000 curves=9 circles=0 dimensions=6
+SKETCH_COUNT=1 (minimum 1)
+Base must be Extrude or Revolve
+Revolve(1) sketch curve 44206
+Revolve(1) sketch curve 44390
+Revolve(1) sketch curve 44406
+Revolve(1) sketch curve 44398
+Revolve(1) sketch curve 43070
+Revolve(1) sketch curve 44371
+Revolve(1) sketch curve 44367
+Revolve(1) sketch curve 44405
+Revolve(1) section curves=8
+Sketches used in sections=1
+Fixed=False
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Тарелка
+Component Фиксатор
+Local prototype
+<папка моделей>\Вариант 1\Фиксатор.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=True
+THICKNESS=6
+Bent sheet requires bend faces
+INNER_BEND_FACES=4
+BEND_STATE=Bent
+BEND_STATE=Bent
+BEND_STATE=Bent
+BEND_STATE=Bent
+Solids: 1
+DATUM_CSYS
+SKETCH
+Base Tab
+AdvancedFlange
+AdvancedFlange
+DATUM_CSYS
+SKETCH
+AdvancedFlange
+AdvancedFlange
+Normal Cutout
+Normal Cutout
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Coincident, Midpoint, Vertical, Horizontal
+PROFILE=SKETCH_000 curves=6 circles=1 dimensions=4
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Tangent, Coincident, Vertical, EqualRadius, Concentric, Midpoint
+PROFILE=SKETCH_001 curves=15 circles=2 dimensions=6
+SKETCH_COUNT=2 (minimum 1)
+FLANGES=4 BENDS=0 CONTOUR_FLANGES=0
+SB Tab(1) sketch curve 37297
+SB Tab(1) sketch curve 42479
+SB Tab(1) sketch curve 36471
+SB Tab(1) sketch curve 36472
+SB Tab(1) sketch curve 42483
+SB Tab(1) section curves=5
+SB Normal Cutout(7) sketch curve 37302
+SB Normal Cutout(7) sketch curve 37306
+SB Normal Cutout(7) sketch curve 36463
+SB Normal Cutout(7) sketch curve 42471
+SB Normal Cutout(7) sketch curve 36464
+SB Normal Cutout(7) sketch curve 41647
+SB Normal Cutout(7) sketch curve 41635
+SB Normal Cutout(7) sketch curve 41634
+SB Normal Cutout(7) sketch curve 36465
+SB Normal Cutout(7) sketch curve 41649
+SB Normal Cutout(7) sketch curve 36461
+SB Normal Cutout(7) sketch curve 41633
+SB Normal Cutout(7) section curves=12
+SB Normal Cutout(8) sketch curve 41650
+SB Normal Cutout(8) sketch curve 37310
+SB Normal Cutout(8) section curves=2
+Sketches used in sections=2
+Fixed=False
+Solved
+Solved
+Solved
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Фиксатор
+Component Основание
+Local prototype
+<папка моделей>\Вариант 1\Основание.prt
+EXPRESSIONS displayed=0 standalone=0
+SHEET_METAL=False
+Solids: 1
+DATUM_CSYS
+SKETCH
+DATUM_CSYS
+SKETCH
+EXTRUDE
+EXTRUDE
+SWP104
+SKETCH_000 WellConstrained DOF=0
+Active part sketch SKETCH_000
+LABEL=Value RELATIONS=Concentric, Coincident, Tangent, EqualRadius, Midpoint, Vertical, Horizontal
+PROFILE=SKETCH_000 curves=16 circles=6 dimensions=9
+SKETCH_001 WellConstrained DOF=0
+Active part sketch SKETCH_001
+LABEL=Value RELATIONS=Collinear, PointOnCurve, EqualRadius, Tangent, Coincident, Vertical, Horizontal
+PROFILE=SKETCH_001 curves=7 circles=0 dimensions=5
+SKETCH_COUNT=2 (minimum 1)
+Base must be Extrude or Revolve
+Extrude(2) sketch curve 46206
+Extrude(2) sketch curve 46078
+Extrude(2) sketch curve 46227
+Extrude(2) sketch curve 46146
+Extrude(2) sketch curve 45971
+Extrude(2) sketch curve 46207
+Extrude(2) sketch curve 46208
+Extrude(2) sketch curve 46209
+Extrude(2) sketch curve 46177
+Extrude(2) sketch curve 46178
+Extrude(2) sketch curve 46179
+Extrude(2) sketch curve 46180
+Extrude(2) sketch curve 46150
+Extrude(2) section curves=13
+Extrude(3) sketch curve 46154
+Extrude(3) section curves=1
+Revolve(4) sketch curve 46061
+Revolve(4) sketch curve 46189
+Revolve(4) sketch curve 46211
+Revolve(4) sketch curve 46191
+Revolve(4) sketch curve 46074
+Revolve(4) sketch curve 46190
+Revolve(4) section curves=6
+Sketches used in sections=2
+Fixed=True
+Solved
+Solved
+Solved
+Solved
+Success R/T/IR/IT 0/0/0/0
+PART=Основание
+Fixed count: 1
+Modeling violations:
+EDIT Тарелка.prt
+DIM SKETCH_000 p5 45 Driving
+TEST SKETCH_000 AngularDim p5 45 -> 45,02 V=26459,8545193413 -> 26447,2748612308 errors=0 changed=True
+DIM SKETCH_000 p4 3 Driving
+DIM SKETCH_000 p3 20 Driving
+DIM SKETCH_000 p2 15 Driving
+DIM SKETCH_000 p1 7 Driving
+DIM SKETCH_000 p0 6 Driving
+EDIT Фиксатор.prt
+DIM SKETCH_000 p2 14 Driving
+TEST SKETCH_000 DiameterDim p2 14 -> 14,02 V=36931,1656159459 -> 36928,5247931613 errors=0 changed=True
+DIM SKETCH_000 p1 84 Driving
+DIM SKETCH_000 p0 65 Driving
+DIM SKETCH_001 p24 p0/2 Driving
+TEST SKETCH_001 RadiusDim p24 32,5 -> 32,52 V=36931,1656159459 -> 36950,131422397 errors=0 changed=True
+DIM SKETCH_001 p23 6 Driving
+DIM SKETCH_001 p22 9 Driving
+TEST SKETCH_001 DiameterDim p22 9 -> 9,02 V=36931,1656159459 -> 36927,0774055831 errors=0 changed=True
+DIM SKETCH_001 p21 10 Driving
+DIM SKETCH_001 p20 100 Driving
+EDIT Основание.prt
+DIM SKETCH_000 p6 64 Driving
+TEST SKETCH_000 DiameterDim p6 64 -> 64,02 V=137477,301980351 -> 137467,247313063 errors=0 changed=True
+DIM SKETCH_000 p5 27 Driving
+DIM SKETCH_000 p4 8 Driving
+DIM SKETCH_000 p3 9 Driving
+DIM SKETCH_000 p2 10 Driving
+DIM SKETCH_000 p1 100 Driving
+DIM SKETCH_000 p0 100 Driving
+DIM SKETCH_001 p11 5 Driving
+TEST SKETCH_001 RadiusDim p11 5 -> 5,02 V=137477,301980351 -> 137478,090742217 errors=0 changed=True
+DIM SKETCH_001 p10 22 Driving
+DIM SKETCH_001 p9 35 Driving
+DIM SKETCH_001 p8 p5/2 Driving
+DIM SKETCH_001 p7 20 Driving
+AUDIT_OK
+FILES_OK
